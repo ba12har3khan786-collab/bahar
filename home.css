@@ -1,0 +1,748 @@
+/* ===================================== */
+/* SCENE 1 : WELCOME SECTION CSS */
+/* ===================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+#welcome{
+    width:100%;
+    min-height:100vh;
+    background:linear-gradient(135deg,#ffdde1,#ee9ca7,#fad0c4);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+    overflow:hidden;
+    padding:40px 20px;
+}
+
+.welcome-content{
+    max-width:750px;
+    text-align:center;
+    background:rgba(255,255,255,0.18);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+    border:2px solid rgba(255,255,255,.35);
+    border-radius:30px;
+    padding:60px 40px;
+    box-shadow:0 20px 60px rgba(0,0,0,.18);
+    z-index:10;
+}
+
+.welcome-content h3{
+    font-size:28px;
+    color:#ff2e63;
+    margin-bottom:20px;
+    letter-spacing:2px;
+}
+
+.welcome-content h1{
+    font-size:60px;
+    color:#ffffff;
+    margin-bottom:15px;
+    text-shadow:0 5px 20px rgba(0,0,0,.25);
+}
+
+.welcome-content h2{
+    font-size:42px;
+    color:#ff0055;
+    margin-bottom:30px;
+}
+
+.welcome-content p{
+    font-size:20px;
+    color:#fff;
+    line-height:1.8;
+    margin-bottom:40px;
+}
+
+.welcome-content button{
+    padding:18px 45px;
+    border:none;
+    border-radius:50px;
+    background:#ff2d75;
+    color:#fff;
+    font-size:20px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.35s;
+    box-shadow:0 12px 30px rgba(255,45,117,.4);
+}
+
+.welcome-content button:hover{
+    transform:translateY(-8px) scale(1.05);
+    background:#ff0055;
+}
+
+.background-hearts{
+    position:absolute;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+    pointer-events:none;
+}
+
+.background-hearts span{
+    position:absolute;
+    font-size:28px;
+    animation:float 8s linear infinite;
+    opacity:.75;
+}
+
+.background-hearts span:nth-child(1){
+    left:5%;
+    top:90%;
+}
+
+.background-hearts span:nth-child(2){
+    left:18%;
+    top:75%;
+}
+
+.background-hearts span:nth-child(3){
+    left:30%;
+    top:95%;
+}
+
+.background-hearts span:nth-child(4){
+    left:45%;
+    top:82%;
+}
+
+.background-hearts span:nth-child(5){
+    left:60%;
+    top:92%;
+}
+
+.background-hearts span:nth-child(6){
+    left:75%;
+    top:80%;
+}
+
+.background-hearts span:nth-child(7){
+    left:88%;
+    top:90%;
+}
+
+.background-hearts span:nth-child(8){
+    left:12%;
+    top:55%;
+}
+
+.background-hearts span:nth-child(9){
+    left:70%;
+    top:60%;
+}
+
+.background-hearts span:nth-child(10){
+    left:50%;
+    top:50%;
+}
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0) rotate(0deg);
+        opacity:0;
+    }
+
+    20%{
+        opacity:1;
+    }
+
+    100%{
+        transform:translateY(-120vh) rotate(360deg);
+        opacity:0;
+    }
+
+}
+
+.bottom-decoration{
+    position:absolute;
+    bottom:25px;
+    left:50%;
+    transform:translateX(-50%);
+    display:flex;
+    gap:18px;
+    font-size:28px;
+}
+
+.bottom-decoration span{
+    animation:heartbeat 2s infinite;
+}
+
+.bottom-decoration span:nth-child(even){
+    animation-delay:.4s;
+}
+
+@keyframes heartbeat{
+
+    0%,100%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.35);
+    }
+
+}
+
+@media(max-width:768px){
+
+    .welcome-content{
+        padding:40px 25px;
+    }
+
+    .welcome-content h1{
+        font-size:42px;
+    }
+
+    .welcome-content h2{
+        font-size:30px;
+    }
+
+    .welcome-content h3{
+        font-size:22px;
+    }
+
+    .welcome-content p{
+        font-size:17px;
+    }
+
+    .welcome-content button{
+        font-size:17px;
+        padding:15px 35px;
+    }
+
+}
+/* ===================================== */
+/* SCENE 2 : LOVE LETTER SECTION CSS */
+/* ===================================== */
+
+#love-letter{
+    width:100%;
+    min-height:100vh;
+    background:linear-gradient(135deg,#fff5f7,#ffe4ec,#ffd6e7);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:80px 20px;
+}
+
+.letter-container{
+    width:100%;
+    max-width:900px;
+    background:rgba(255,255,255,0.7);
+    backdrop-filter:blur(15px);
+    -webkit-backdrop-filter:blur(15px);
+    border:2px solid rgba(255,255,255,.5);
+    border-radius:25px;
+    padding:50px;
+    box-shadow:0 15px 40px rgba(0,0,0,.12);
+}
+
+.letter-header{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:15px;
+    margin-bottom:35px;
+}
+
+.letter-header span{
+    font-size:35px;
+}
+
+.letter-header h1{
+    font-size:40px;
+    color:#ff2d75;
+    text-align:center;
+}
+
+.letter-body{
+    text-align:center;
+}
+
+.letter-body p{
+    font-size:19px;
+    color:#555;
+    line-height:1.9;
+    margin-bottom:22px;
+}
+
+.letter-body h2{
+    font-size:32px;
+    color:#ff2d75;
+    margin:25px 0;
+}
+
+.letter-body h3{
+    font-size:24px;
+    color:#ff6b9e;
+    margin-top:20px;
+}
+
+.letter-footer{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+    margin-top:40px;
+    font-size:28px;
+}
+
+.letter-footer span{
+    transition:.3s;
+    cursor:default;
+}
+
+.letter-footer span:hover{
+    transform:translateY(-8px) scale(1.3);
+}
+
+@media(max-width:768px){
+
+    .letter-container{
+        padding:35px 25px;
+    }
+
+    .letter-header{
+        flex-direction:column;
+    }
+
+    .letter-header h1{
+        font-size:30px;
+    }
+
+    .letter-body p{
+        font-size:17px;
+    }
+
+    .letter-body h2{
+        font-size:25px;
+    }
+
+    .letter-body h3{
+        font-size:20px;
+    }
+
+    .letter-footer{
+        font-size:24px;
+    }
+
+}
+/* ===================================== */
+/* SCENE 3 : OUR BEAUTIFUL JOURNEY CSS */
+/* ===================================== */
+
+#our-journey{
+    width:100%;
+    min-height:100vh;
+    padding:80px 20px;
+    background:linear-gradient(135deg,#ffe6f0,#fff0f5,#ffe4ec);
+}
+
+.section-title{
+    max-width:800px;
+    margin:0 auto 60px;
+    text-align:center;
+}
+
+.section-title h5{
+    font-size:24px;
+    color:#ff2d75;
+    margin-bottom:15px;
+}
+
+.section-title h2{
+    font-size:42px;
+    color:#d81b60;
+    margin-bottom:20px;
+}
+
+.section-title p{
+    font-size:18px;
+    color:#666;
+    line-height:1.8;
+}
+
+.timeline{
+    max-width:900px;
+    margin:auto;
+    position:relative;
+    padding-left:40px;
+}
+
+.timeline::before{
+    content:"";
+    position:absolute;
+    left:20px;
+    top:0;
+    width:4px;
+    height:100%;
+    background:#ff6b9e;
+    border-radius:50px;
+}
+
+.timeline-item{
+    position:relative;
+    margin-bottom:40px;
+}
+
+.timeline-icon{
+    position:absolute;
+    left:-4px;
+    top:10px;
+    width:50px;
+    height:50px;
+    background:#ff2d75;
+    color:#fff;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:22px;
+    box-shadow:0 8px 20px rgba(255,45,117,.3);
+}
+
+.timeline-content{
+    margin-left:80px;
+    background:rgba(255,255,255,.7);
+    backdrop-filter:blur(12px);
+    -webkit-backdrop-filter:blur(12px);
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.timeline-content:hover{
+    transform:translateY(-6px);
+}
+
+.timeline-content h3{
+    color:#ff2d75;
+    margin-bottom:10px;
+    font-size:24px;
+}
+
+.timeline-content p{
+    color:#555;
+    font-size:17px;
+    line-height:1.8;
+}
+
+.journey-ending{
+    max-width:800px;
+    margin:60px auto 0;
+    text-align:center;
+}
+
+.journey-ending h2{
+    color:#d81b60;
+    font-size:34px;
+    margin-bottom:20px;
+}
+
+.journey-ending p{
+    color:#666;
+    font-size:18px;
+    line-height:1.8;
+}
+
+@media(max-width:768px){
+
+    .section-title h2{
+        font-size:32px;
+    }
+
+    .timeline{
+        padding-left:25px;
+    }
+
+    .timeline::before{
+        left:12px;
+    }
+
+    .timeline-icon{
+        width:40px;
+        height:40px;
+        left:-7px;
+        font-size:18px;
+    }
+
+    .timeline-content{
+        margin-left:60px;
+        padding:20px;
+    }
+
+    .timeline-content h3{
+        font-size:20px;
+    }
+
+    .timeline-content p{
+        font-size:16px;
+    }
+
+    .journey-ending h2{
+        font-size:26px;
+    }
+
+    .journey-ending p{
+        font-size:16px;
+    }
+
+}
+/* ===================================== */
+/* SCENE 4 : MEMORIES GALLERY CSS */
+/* ===================================== */
+
+#memories-gallery{
+    width:100%;
+    min-height:100vh;
+    padding:80px 20px;
+    background:linear-gradient(135deg,#fff0f5,#ffe4ec,#ffd6e8);
+}
+
+.gallery-header{
+    max-width:800px;
+    margin:0 auto 60px;
+    text-align:center;
+}
+
+.gallery-header h5{
+    font-size:24px;
+    color:#ff2d75;
+    margin-bottom:15px;
+}
+
+.gallery-header h2{
+    font-size:42px;
+    color:#d81b60;
+    margin-bottom:20px;
+}
+
+.gallery-header p{
+    font-size:18px;
+    color:#666;
+    line-height:1.8;
+}
+
+.gallery-container{
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.gallery-card{
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 12px 30px rgba(0,0,0,.10);
+    transition:.35s;
+}
+
+.gallery-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 40px rgba(255,45,117,.25);
+}
+
+.gallery-image{
+    width:100%;
+    height:320px;
+    overflow:hidden;
+}
+
+.gallery-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.gallery-card:hover img{
+    transform:scale(1.08);
+}
+
+.gallery-content{
+    padding:25px;
+    text-align:center;
+}
+
+.gallery-content h3{
+    color:#ff2d75;
+    font-size:24px;
+    margin-bottom:12px;
+}
+
+.gallery-content p{
+    color:#666;
+    font-size:17px;
+    line-height:1.7;
+}
+
+.gallery-footer{
+    max-width:800px;
+    margin:70px auto 0;
+    text-align:center;
+}
+
+.gallery-footer h2{
+    color:#d81b60;
+    font-size:34px;
+    margin-bottom:15px;
+}
+
+.gallery-footer p{
+    color:#666;
+    font-size:18px;
+    line-height:1.8;
+}
+
+@media(max-width:768px){
+
+    #memories-gallery{
+        padding:60px 15px;
+    }
+
+    .gallery-header h2{
+        font-size:30px;
+    }
+
+    .gallery-header p{
+        font-size:16px;
+    }
+
+    .gallery-image{
+        height:250px;
+    }
+
+    .gallery-content h3{
+        font-size:21px;
+    }
+
+    .gallery-content p{
+        font-size:16px;
+    }
+
+    .gallery-footer h2{
+        font-size:28px;
+    }
+
+    .gallery-footer p{
+        font-size:16px;
+    }
+
+}
+/* ===================================== */
+/* SCENE 5 : WHY YOU'RE SO SPECIAL CSS */
+/* ===================================== */
+
+#special{
+    width:100%;
+    min-height:100vh;
+    padding:80px 20px;
+    background:linear-gradient(135deg,#ffe6f0,#fff5f8,#ffd9e8);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+#special .section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+#special .section-title h5{
+    font-size:24px;
+    color:#ff2d75;
+    margin-bottom:10px;
+}
+
+#special .section-title h2{
+    font-size:40px;
+    color:#d81b60;
+}
+
+.reasons{
+    width:100%;
+    max-width:1100px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.reason-card{
+    background:rgba(255,255,255,.75);
+    backdrop-filter:blur(12px);
+    -webkit-backdrop-filter:blur(12px);
+    padding:30px 25px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.35s ease;
+}
+
+.reason-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 40px rgba(255,45,117,.25);
+}
+
+.reason-card h3{
+    font-size:24px;
+    color:#ff2d75;
+    margin-bottom:15px;
+}
+
+.reason-card p{
+    font-size:17px;
+    color:#666;
+    line-height:1.7;
+}
+
+.ending-message{
+    margin-top:60px;
+    text-align:center;
+}
+
+.ending-message h2{
+    font-size:32px;
+    color:#d81b60;
+    line-height:1.5;
+}
+
+@media(max-width:768px){
+
+    #special{
+        padding:60px 15px;
+    }
+
+    #special .section-title h2{
+        font-size:30px;
+    }
+
+    .reason-card{
+        padding:25px 20px;
+    }
+
+    .reason-card h3{
+        font-size:21px;
+    }
+
+    .reason-card p{
+        font-size:16px;
+    }
+
+    .ending-message h2{
+        font-size:24px;
+    }
+
+}
